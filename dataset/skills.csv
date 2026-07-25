@@ -1,0 +1,103 @@
+skill,category
+Python,Programming
+JavaScript,Programming
+TypeScript,Programming
+Java,Programming
+C++,Programming
+C#,Programming
+Go,Programming
+Rust,Programming
+Ruby,Programming
+PHP,Programming
+Swift,Programming
+Kotlin,Programming
+Scala,Programming
+R,Programming
+MATLAB,Programming
+React,Frontend
+Vue.js,Frontend
+Angular,Frontend
+Next.js,Frontend
+Nuxt.js,Frontend
+HTML,Frontend
+CSS,Frontend
+SASS,Frontend
+Tailwind CSS,Frontend
+Bootstrap,Frontend
+jQuery,Frontend
+Redux,Frontend
+GraphQL,Frontend
+Node.js,Backend
+Express.js,Backend
+Django,Backend
+Flask,Backend
+FastAPI,Backend
+Spring Boot,Backend
+Laravel,Backend
+Ruby on Rails,Backend
+ASP.NET,Backend
+REST API,Backend
+Microservices,Backend
+MySQL,Database
+PostgreSQL,Database
+MongoDB,Database
+Redis,Database
+SQLite,Database
+Oracle,Database
+SQL Server,Database
+Cassandra,Database
+DynamoDB,Database
+Firebase,Database
+Elasticsearch,Database
+AWS,Cloud
+Azure,Cloud
+Google Cloud,Cloud
+Docker,DevOps
+Kubernetes,DevOps
+Jenkins,DevOps
+Git,DevOps
+GitHub,DevOps
+GitLab,DevOps
+CI/CD,DevOps
+Terraform,DevOps
+Ansible,DevOps
+Linux,DevOps
+Nginx,DevOps
+Machine Learning,AI/ML
+Deep Learning,AI/ML
+TensorFlow,AI/ML
+PyTorch,AI/ML
+Keras,AI/ML
+scikit-learn,AI/ML
+NLP,AI/ML
+Computer Vision,AI/ML
+Data Analysis,Data Science
+Pandas,Data Science
+NumPy,Data Science
+Matplotlib,Data Science
+Seaborn,Data Science
+Tableau,Data Science
+Power BI,Data Science
+Spark,Data Science
+Hadoop,Data Science
+Data Visualization,Data Science
+Statistics,Data Science
+Agile,Methodology
+Scrum,Methodology
+Jira,Methodology
+Confluence,Methodology
+TDD,Methodology
+Unit Testing,Testing
+Jest,Testing
+Pytest,Testing
+Selenium,Testing
+Cypress,Testing
+Postman,Testing
+Communication,Soft Skills
+Leadership,Soft Skills
+Problem Solving,Soft Skills
+Teamwork,Soft Skills
+Time Management,Soft Skills
+Critical Thinking,Soft Skills
+Adaptability,Soft Skills
+Creativity,Soft Skills

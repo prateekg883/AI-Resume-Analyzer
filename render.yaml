@@ -1,0 +1,39 @@
+# Render deployment config — AI Resume Analyzer
+# https://render.com/docs/render-yaml-specification
+
+services:
+  # ── Flask Backend ──────────────────────────────────────────────────────────
+  - type: web
+    name: ai-resume-analyzer-backend
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt && python -m spacy download en_core_web_sm
+    startCommand: gunicorn "app:create_app()" --bind 0.0.0.0:$PORT --workers 2 --timeout 120
+    envVars:
+      - key: FLASK_ENV
+        value: production
+      - key: FLASK_DEBUG
+        value: "False"
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: CORS_ORIGIN
+        value: https://ai-resume-analyzer-frontend.onrender.com  # update to your frontend URL
+      - key: UPLOAD_FOLDER
+        value: uploads
+      - key: MAX_CONTENT_LENGTH
+        value: "16777216"
+
+  # ── React Frontend ─────────────────────────────────────────────────────────
+  - type: web
+    name: ai-resume-analyzer-frontend
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: build
+    envVars:
+      - key: REACT_APP_API_URL
+        value: https://ai-resume-analyzer-backend.onrender.com/api
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html

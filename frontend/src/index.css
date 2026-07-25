@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Base ──────────────────────────────────────────────────────────────────── */
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    @apply bg-slate-50 text-gray-900 font-sans antialiased;
+    @apply dark:bg-dark-bg dark:text-dark-text;
+    background-image: var(--bg-pattern);
+  }
+
+  :root {
+    --bg-pattern: none;
+  }
+
+  .dark {
+    --bg-pattern: radial-gradient(ellipse at 20% 50%, rgba(124,58,237,0.06) 0%, transparent 50%),
+                  radial-gradient(ellipse at 80% 20%, rgba(6,182,212,0.04) 0%, transparent 50%);
+  }
+}
+
+/* ── Components ────────────────────────────────────────────────────────────── */
+@layer components {
+
+  /* Buttons */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2
+           bg-gradient-to-r from-primary-600 to-primary-700
+           hover:from-primary-500 hover:to-primary-600
+           text-white font-semibold py-2.5 px-5 rounded-xl
+           transition-all duration-200 shadow-glow-sm hover:shadow-glow-md
+           active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed
+           disabled:shadow-none focus:outline-none focus:ring-2
+           focus:ring-primary-500 focus:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2
+           bg-white hover:bg-gray-50 text-gray-700 font-semibold
+           py-2.5 px-5 rounded-xl border border-gray-200
+           transition-all duration-200 shadow-sm hover:shadow-card
+           active:scale-95 dark:bg-dark-card dark:text-dark-text
+           dark:border-dark-border dark:hover:bg-dark-border
+           focus:outline-none focus:ring-2 focus:ring-primary-500;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2
+           text-gray-600 hover:text-primary-600 hover:bg-primary-50
+           dark:text-dark-muted dark:hover:text-primary-400 dark:hover:bg-primary-900/20
+           font-medium py-2 px-3 rounded-xl transition-all duration-150;
+  }
+
+  /* Cards */
+  .card {
+    @apply bg-white rounded-2xl shadow-card border border-gray-100 p-6
+           dark:bg-dark-card dark:border-dark-border;
+  }
+
+  .card-glass {
+    @apply rounded-2xl border border-white/10 p-6 backdrop-blur-sm
+           bg-white/70 dark:bg-dark-glass shadow-glass;
+  }
+
+  .card-hover {
+    @apply card transition-all duration-200 hover:shadow-card-hover
+           hover:-translate-y-0.5 cursor-pointer;
+  }
+
+  /* Gradient card highlight */
+  .card-gradient {
+    @apply card bg-gradient-to-br from-primary-50 to-violet-50
+           dark:from-primary-900/20 dark:to-violet-900/20
+           border-primary-100 dark:border-primary-900/40;
+  }
+
+  /* Form inputs */
+  .input-field {
+    @apply w-full px-4 py-3 rounded-xl border border-gray-200 bg-white text-gray-900
+           focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent
+           transition-all duration-200 placeholder-gray-400
+           dark:bg-dark-card dark:border-dark-border dark:text-dark-text dark:placeholder-dark-muted;
+  }
+
+  /* Form labels */
+  .label {
+    @apply block text-sm font-semibold text-gray-700 dark:text-dark-muted mb-1.5;
+  }
+
+  /* Tags */
+  .tag {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold
+           transition-all duration-150;
+  }
+
+  .tag-primary {
+    @apply tag bg-primary-50 text-primary-700 border border-primary-100
+           dark:bg-primary-900/30 dark:text-primary-300 dark:border-primary-800/50;
+  }
+
+  .tag-success {
+    @apply tag bg-emerald-50 text-emerald-700 border border-emerald-100
+           dark:bg-emerald-900/30 dark:text-emerald-400 dark:border-emerald-900/50;
+  }
+
+  .tag-warning {
+    @apply tag bg-amber-50 text-amber-700 border border-amber-100
+           dark:bg-amber-900/30 dark:text-amber-400 dark:border-amber-900/50;
+  }
+
+  .tag-danger {
+    @apply tag bg-red-50 text-red-700 border border-red-100
+           dark:bg-red-900/30 dark:text-red-400 dark:border-red-900/50;
+  }
+
+  .tag-cyan {
+    @apply tag bg-cyan-50 text-cyan-700 border border-cyan-100
+           dark:bg-cyan-900/30 dark:text-cyan-400 dark:border-cyan-900/50;
+  }
+
+  /* Score badge */
+  .score-badge {
+    @apply inline-flex items-center justify-center w-14 h-14
+           rounded-2xl font-bold text-lg shadow-glow-sm;
+  }
+
+  /* Section title */
+  .section-title {
+    @apply text-xl font-bold text-gray-900 dark:text-dark-text;
+  }
+
+  /* Progress bar */
+  .progress-track {
+    @apply h-2 bg-gray-100 dark:bg-dark-border rounded-full overflow-hidden;
+  }
+
+  .progress-fill {
+    @apply h-full rounded-full transition-all duration-700 ease-out;
+  }
+
+  /* Animated progress bar fill (used by JobRoleCards, KeywordAnalysis) */
+  .progress-bar {
+    transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Gradient text */
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary-600 via-violet-500 to-accent-cyan
+           bg-clip-text text-transparent;
+  }
+
+  /* Glow chip */
+  .glow-chip {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold
+           bg-primary-600/10 text-primary-400 border border-primary-500/20
+           backdrop-blur-sm;
+  }
+
+  /* Skeleton loader */
+  .skeleton {
+    @apply animate-pulse bg-gray-100 dark:bg-dark-border rounded-xl;
+  }
+}
+
+/* ── Utilities ─────────────────────────────────────────────────────────────── */
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+
+  .scrollbar-hide {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar { display: none; }
+}
+
+/* ── Scrollbar ─────────────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { @apply bg-transparent; }
+::-webkit-scrollbar-thumb { @apply bg-gray-300 rounded-full dark:bg-dark-border; }
+::-webkit-scrollbar-thumb:hover { @apply bg-gray-400 dark:bg-gray-600; }
+
+/* ── Shimmer skeleton ───────────────────────────────────────────────────────── */
+.shimmer-bg {
+  background: linear-gradient(90deg,
+    rgba(255,255,255,0) 0%,
+    rgba(255,255,255,0.3) 50%,
+    rgba(255,255,255,0) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.8s linear infinite;
+}
+
+/* ── Score ring colors ─────────────────────────────────────────────────────── */
+.score-excellent { @apply text-emerald-600 dark:text-emerald-400; }
+.score-good      { @apply text-blue-600 dark:text-blue-400; }
+.score-average   { @apply text-amber-600 dark:text-amber-400; }
+.score-poor      { @apply text-red-600 dark:text-red-400; }

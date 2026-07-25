@@ -1,0 +1,52 @@
+John Doe
+john.doe@email.com | +1 (555) 123-4567 | linkedin.com/in/johndoe | github.com/johndoe
+
+SUMMARY
+Results-driven Software Engineer with 4+ years of experience building scalable web applications.
+Passionate about clean code, performance optimization, and delivering impactful solutions.
+
+SKILLS
+Programming Languages: Python, JavaScript, TypeScript, Java
+Frontend: React, Next.js, HTML, CSS, Tailwind CSS, Redux
+Backend: Node.js, Express.js, Django, Flask, REST API
+Databases: MySQL, PostgreSQL, MongoDB, Redis
+Cloud & DevOps: AWS, Docker, Kubernetes, Git, CI/CD, Jenkins
+AI/ML: Machine Learning, scikit-learn, Pandas, NumPy
+Tools: Jira, Postman, Linux, Agile, Scrum
+
+EXPERIENCE
+
+Senior Software Engineer | TechCorp Inc. | Jan 2022 – Present
+- Developed and maintained 5+ microservices using Python and Flask, reducing API response time by 40%
+- Led a team of 4 engineers to deliver a real-time dashboard using React and WebSockets
+- Implemented CI/CD pipelines with Jenkins and Docker, cutting deployment time by 60%
+- Optimized PostgreSQL queries, improving database performance by 35%
+- Collaborated with product managers to define technical requirements for 3 major features
+
+Software Engineer | StartupXYZ | Jun 2020 – Dec 2021
+- Built a full-stack e-commerce platform using React, Node.js, and MongoDB
+- Integrated third-party payment APIs (Stripe, PayPal) handling $500K+ monthly transactions
+- Developed RESTful APIs consumed by 10,000+ daily active users
+- Reduced page load time by 50% through code splitting and lazy loading
+- Mentored 2 junior developers and conducted weekly code reviews
+
+EDUCATION
+
+Bachelor of Science in Computer Science
+State University | 2016 – 2020 | GPA: 3.8/4.0
+
+PROJECTS
+
+AI Chatbot Platform (2023)
+- Built an NLP-powered chatbot using Python, spaCy, and TensorFlow
+- Deployed on AWS with Docker, serving 1,000+ concurrent users
+- Achieved 92% intent recognition accuracy
+
+E-Commerce Analytics Dashboard (2022)
+- Developed a real-time analytics dashboard using React and Chart.js
+- Integrated with Google Analytics API and custom event tracking
+- Reduced reporting time from 2 hours to 5 minutes
+
+CERTIFICATIONS
+- AWS Certified Developer – Associate (2022)
+- Google Professional Data Engineer (2023)
